@@ -12,17 +12,11 @@
 class PrestonCheck < Formula
   desc "Pre-deployment security audit for fintech and financial systems"
   homepage "https://preston-check.com"
-  url "https://github.com/preston-check/preston-check/releases/download/v1.8.562/preston-check-1.8.562.tar.gz"
-  sha256 "064fbd40b30bdd214f0fffb136c544e6e6c51fa77c16b3ebcc95dbf143686e0b"
+  url "https://github.com/preston-check/preston-check/releases/download/v1.8.563/preston-check-1.8.563.tar.gz"
+  sha256 "60076d26abdffae8006d400e798dc9324c1d98c59820a46578c3360158aeba3c"
   license "Apache-2.0"
-  version "1.8.562"
+  version "1.8.563"
 
-  bottle do
-    root_url "https://github.com/preston-check/preston-check/releases/download/v1.8.562"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "37127bd7748ccf636946860a8ad305f9d9d3b894fcbed32271dfc75fa07d1d22"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2fe5a498c30b3ce7a9b934222881ef9a6bd932e9cdb8c2f318afb8a035531ced"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "2b76e5449749ea23488d4d3c6aae22d0eba1d2b67afdc2e8af7a701832d28415"
-  end
 
 
 
