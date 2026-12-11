@@ -17,6 +17,13 @@ class PrestonCheck < Formula
   license "Apache-2.0"
   version "1.8.572"
 
+  bottle do
+    root_url "https://github.com/preston-check/preston-check/releases/download/v1.8.572"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "5f89a60cc37d5ccf605d31d816836dea53cf01e8057034607cc541a2a81f6578"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2bd37adc5d1ae127d22a736a189dc7666e00e4ab0a5b351681281c5ce3127790"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "95154d19e020e823a4c59f313500a147ce75f54840dcc5b978922541f5eac185"
+  end
+
 
 
 
