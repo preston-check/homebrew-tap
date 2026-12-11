@@ -19,6 +19,7 @@ class PrestonCheck < Formula
 
   bottle do
     root_url "https://github.com/preston-check/preston-check/releases/download/v1.8.573"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "630823baa6e34ab9a686b1660c2ea3df0fb0a0f0696a2827078b7dd061660cb0"
     sha256 cellar: :any_skip_relocation, arm64_sequoia: "cca867e7b9806fff573cf71bf4a88088be853d7f6c773bb2dc4f08d920557f7f"
     sha256 cellar: :any_skip_relocation, x86_64_linux:  "e9f2ac30edf59093c9cf60adb9d74f18009b5ad101c8b8c7aeb8a5903d631b44"
   end
